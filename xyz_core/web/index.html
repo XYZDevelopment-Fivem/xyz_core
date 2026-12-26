@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https:; img-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'none'">
+  <link rel="stylesheet" href="style.css">
+  <title>XYZ Development</title>
+  <script defer src="console.js"></script>
+</head>
+<body hidden>
+  <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="refresh" viewBox="0 0 24 24"><path d="M20 5v6h-6M4 19v-6h6M5 8a8 8 0 0 1 15 3M4 13a8 8 0 0 0 15 3"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+    <symbol id="people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-8 14-8 14 0M16 5c4 0 4 6 0 6m2 3q4 1 4 6"/></symbol>
+    <symbol id="look" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></symbol>
+    <symbol id="cube" viewBox="0 0 24 24"><path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/></symbol>
+    <symbol id="chip" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3M9 9h6v6H9z"/></symbol>
+    <symbol id="link" viewBox="0 0 24 24"><path d="M11 7l3-3a5 5 0 0 1 7 7l-4 4a5 5 0 0 1-7-1M13 17l-3 3a5 5 0 0 1-7-7l4-4a5 5 0 0 1 7 1"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="1"/><path d="M15 5V3H4v13h1"/></symbol>
+    <symbol id="chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+    <symbol id="activity" viewBox="0 0 24 24"><path d="M1 12h5l4-9 4 18 4-9h5"/></symbol>
+    <symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="aim" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 1v6m0 10v6M1 12h6m10 0h6"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="db" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8.5" ry="3.5"/><path d="M3.5 5.5v13c0 4.7 17 4.7 17 0v-13M3.5 12c0 4.7 17 4.7 17 0"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="jump" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="reset" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2.3 7M3 4v7h7"/></symbol>
+    <symbol id="sliders" viewBox="0 0 24 24"><path d="M2 6h4m4 0h12M2 18h11m4 0h5"/><circle cx="8" cy="6" r="2.5"/><circle cx="15" cy="18" r="2.5"/></symbol>
+    <symbol id="bell" viewBox="0 0 24 24"><path d="M5 10a7 7 0 0 1 14 0c0 3 1 5 2 7H3c1-2 2-4 2-7m5 10q2 3 4 0"/></symbol>
+    <symbol id="progress" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="10" rx="3"/><path d="M6 11v2m3-2v2m3-2v2"/></symbol>
+    <symbol id="text" viewBox="0 0 24 24"><path d="M4 8V5h16v3m-8-3v14m-4 0h8"/></symbol>
+    <symbol id="map" viewBox="0 0 24 24"><path d="M3 5.5 9 3l6 2.5L21 3v15.5L15 21l-6-2.5L3 21zM9 3v15.5M15 5.5V21"/></symbol>
+  </svg>
+  <main id="panel" role="dialog" aria-modal="true" aria-label="XYZ Development">
+    <header>
+      <button id="brand" aria-label="XYZ Development">
+        <img src="logo.webp" alt="">
+        <span><svg viewBox="-4 0 106 32" aria-label="XYZ"><path fill="currentColor" stroke="none" d="M5 0h13l5 8 8-8h14L28 16l10 16H24l-5-8-8 8H-3l17-16zM33 0h13l5 10 10-10h13L55 20l-3 12H40l3-12zM76 0h26l-2 8-20 15h17l-2 9H58l2-8L81 9H66z"/></svg>DEVELOPMENT</span>
+      </button>
+      <nav>
+        <button data-page="overview" data-t="overview"></button>
+        <button data-page="resources" data-t="resources"></button>
+        <button data-page="systems" data-t="systems"></button>
+        <button data-page="settings" data-t="settings"></button>
+      </nav>
+      <div class="tools">
+        <button id="reload" class="white"><svg><use href="#refresh"/></svg><span data-t="refresh"></span></button>
+        <button id="close"><svg><use href="#x"/></svg></button>
+      </div>
+    </header>
+    <section id="overview">
+      <div class="intro">
+        <div class="eyebrow"><svg><use href="#activity"/></svg><span id="health"></span></div>
+        <div class="headline"><h1>XYZ CORE</h1><span id="version"></span></div>
+        <div class="overviewLinks">
+          <button id="running"></button><i></i><button id="connected"></button>
+        </div>
+        <div id="providers"></div>
+        <div class="meta">
+          <div><svg><use href="#people"/></svg><span id="count"></span><span id="max"></span><span data-t="players"></span></div>
+          <div><svg><use href="#clock"/></svg><span data-t="updated"></span><time></time></div>
+        </div>
+      </div>
+      <div class="feature">
+        <img src="los-angeles.jpg" alt="">
+        <button id="spotlight">
+          <span class="featureIcon"><svg><use href="#map"/></svg></span>
+          <span class="featureName"><strong></strong><small></small></span>
+          <svg><use href="#jump"/></svg>
+        </button>
+      </div>
+    </section>
+    <section id="catalog" hidden>
+      <aside>
+        <div class="listTitle"><h2 id="listName"></h2><span id="total"></span></div>
+        <label class="search"><svg><use href="#look"/></svg><input id="query" type="search" maxlength="70" autocomplete="off" spellcheck="false"><kbd>/</kbd></label>
+        <div id="rows"></div>
+      </aside>
+      <article id="details">
+        <div class="detailTop"><span class="eyebrow" id="detailType"></span><div id="state"></div></div>
+        <h2 id="title"></h2>
+        <p id="slug"></p>
+        <dl id="specs"></dl>
+        <div class="detailsBottom">
+          <button id="copydata" class="white"><svg><use href="#copy"/></svg><span data-t="copy"></span></button>
+          <div><svg><use href="#clock"/></svg><span data-t="updated"></span><time></time></div>
+        </div>
+      </article>
+      <div id="noMatch" hidden><svg><use href="#look"/></svg><h2 data-t="noneFound"></h2><button id="clear" class="white" data-t="clear"></button></div>
+    </section>
+    <section id="settings" hidden>
+      <div class="settingsIntro">
+        <div class="eyebrow"><svg><use href="#sliders"/></svg><span data-t="local"></span></div>
+        <h2 data-t="settings"></h2><p data-t="settingsInfo"></p>
+        <button id="resetButton"><svg><use href="#reset"/></svg><span data-t="defaults"></span></button>
+      </div>
+      <div class="preferences">
+        <div><span data-t="openOn"></span><div data-setting="tab"></div></div>
+        <div><span data-t="auto"></span><div data-setting="interval"></div></div>
+        <div><span data-t="zoom"></span><div data-setting="scale"></div></div>
+        <div><label for="dim" data-t="dim"></label><div class="range"><input id="dim" type="range" min="0" max="90" step="5"><output for="dim"></output></div></div>
+        <div><span id="stoppedLabel" data-t="showStopped"></span><button id="showStopped" aria-labelledby="stoppedLabel" role="switch"></button></div>
+      </div>
+    </section>
+    <div id="toast" role="status" hidden></div>
+  </main>
+</body>
+</html>
